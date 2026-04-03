@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EJALTV</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #001f3f; /* Dark blue background */
+color: #fff;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.header {
+width: 100%;
+background-color: #001a35; /* Slightly darker blue */
+text-align: center;
+padding: 10px 0;
+}
+
+.header img {
+height: auto;
+max-height: 70px;
+}
+
+nav {
+background-color: #003366;
+padding: 10px 0;
+width: 100%;
+text-align: center;
+}
+
+nav a {
+color: white;
+margin: 0 20px;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+.container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+gap: 15px;
+padding: 20px;
+max-width: 1200px;
+width: 100%;
+}
+
+.channel {
+background-color: #222;
+border: 1px solid #444;
+border-radius: 8px;
+text-align: center;
+padding: 15px;
+transition: transform 0.2s ease, background-color 0.2s ease;
+cursor: pointer;
+}
+
+.channel:hover {
+transform: scale(1.05);
+background-color: #333;
+}
+
+.channel img {
+width: 100%;
+height: auto;
+max-height: 80px;
+margin-bottom: 10px;
+}
+
+.channel span {
+display: block;
+font-size: 14px;
+margin-top: 5px;
+color: #fff; /* Change channel name text color to white */
+text-decoration: none; /* Remove underline from channel names */
+}
+
+.footer {
+text-align: center;
+margin-top: auto;
+padding: 20px;
+font-size: 12px;
+}
+
+.footer a {
+color: #f33;
+text-decoration: none;
+margin: 0 5px;
+}
+
+.footer a:hover {
+text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+<img src="https://raw.githubusercontent.com/hpmurah2u/pejal/PEJAL/logo%20ejal%20tv%20baru%20149x70.png?raw=true" alt="Ejal TV Logo">
+</div>
+
+<!-- Menu bar -->
+<nav>
+<a href="#">Filem</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-VOD/">VOD</a>
+<a href="#">Drama</a>
+</nav>
+
+<div class="container">
+<!-- 50 channel tiles with URLs -->
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-tv1/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/395_144.png" alt="TV1">
+<span>TV1</span>
+</a>
+<a href="https://rtm-player.glueapi.io/latest/h/2" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/396_144.png" alt="TV2">
+<span>TV2</span>
+</a>
+<a href="https://kwangsoo.myeffect.net/tv3.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/106_144.png" alt="TV3">
+<span>TV3</span>
+</a>
+<a href="https://rtm-player.glueapi.io/latest/h/6" target="_blank" class="channel">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/TV6_RTM.png" alt="TV6">
+<span>TV6</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-didiktv/" target="_blank" class="channel">
+<img src="https://www.tvmalaysia.live/images/didiktv-live-streaming-online.webp" alt="Didik TV">
+<span>Didik TV</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-8TV/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/115_144.png" alt="8TV">
+<span>8TV</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-tv9/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/48_144.png" alt="TV9">
+<span>TV9</span>
+</a>
+<a href="https://sepahtu.3utilities.com/alhijrah.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/149_144.png" alt="Al-Hijrah">
+<span>Al-Hijrah</span>
+</a>
+<a href="https://astro.com.my/channel8" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/93_144.png" alt="NTV7">
+<span>NTV7</span>
+</a>
+<a href="https://sepahtu.3utilities.com/tvs.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/429_144.png" alt="TVS">
+<span>TVS</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-ria/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/193_144.png" alt="Astro Ria">
+<span>Astro Ria</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-prima/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/316_144.png" alt="Astro Prima">
+<span>Astro Prima</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-citra/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/301_144.png" alt="Astro Citra">
+<span>Astro Citra</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-oasis/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/315_144.png" alt="Astro Oasis">
+<span>Astro Oasis</span>
+</a>
+<a href="https://sepahtu.3utilities.com/aura.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/400_144.png" alt="Astro Aura">
+<span>Astro Aura</span>
+</a>
+<a href="https://sepahtu.3utilities.com/rania.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/401_144.png" alt="Astro Rania">
+<span>Astro Rania</span>
+</a>
+<a href="https://rtm-player.glueapi.io/latest/h/3" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/467_144.png" alt="TV Okey HD">
+<span>TV Okey HD</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-arena/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/235_144.png" alt="Astro Arena">
+<span>Astro Arena</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-arena2/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/457_144.png" alt="Astro Arena 2">
+<span>Astro Arena 2</span>
+</a>
+<a href="https://sepahtu.3utilities.com/sports/arenabola1.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/486_144.png" alt="Arena Bola">
+<span>Arena Bola</span>
+</a>
+<a href="https://sepahtu.3utilities.com/sports/arenabola2.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/487_144.png" alt="Arena Bola 2">
+<span>Arena Bola 2</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-grandstand/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/543_144.png" alt="Astro Grandstand">
+<span>Astro Grandstand</span>
+</a>
+<a href="https://sepahtu.3utilities.com/sports/premierleague.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/536_144.png" alt="Astro Premier League">
+<span>Astro Premier League</span>
+</a>
+<a href="https://sepahtu.3utilities.com/sports/premierleague2.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/537_144.png" alt="Astro Premier League 2">
+<span>Astro Premier League 2</span>
+</a>
+<a href="https://sepahtu.3utilities.com/premierleague3.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/538_144.png" alt="Astro Premier League 3">
+<span>Astro Premier League 3</span>
+</a>
+<a href="https://astro.com.my/channel24" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/568_144.png" alt="Astro Premier League 4">
+<span>Astro Premier League 4</span>
+</a>
+<a href="https://sepahtu.3utilities.com/football.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/539_144.png" alt="Astro Football">
+<span>Astro Football</span>
+</a>
+<a href="https://sepahtu.3utilities.com/badminton.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/540_144.png" alt="Astro Badminton">
+<span>Astro Badminton</span>
+</a>
+<a href="https://sepahtu.3utilities.com/badminton2.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/541_144.png" alt="Astro Badminton 2">
+<span>Astro Badminton 2</span>
+</a>
+<a href="https://bosiptv.com/sp/AstroSportsPlus.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/542_144.png" alt="Astro Sports Plus">
+<span>Astro Sports Plus</span>
+</a>
+<a href="https://rtm-player.glueapi.io/latest/h/4" target="_blank" class="channel">
+<img src="https://static.wikia.nocookie.net/logopedia/images/b/b2/Sukan_RTM_1_April.png" alt="Sukan RTM">
+<span>Sukan RTM</span>
+</a>
+<a href="https://bosiptv.com/sp/bein2.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/236_144.png" alt="beIN Sports 1">
+<span>beIN Sports 1</span>
+</a>
+<a href="https://bosiptv.com/sp/bein.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/466_144.png" alt="beIN Sports 2">
+<span>beIN Sports 1</span>
+</a>
+<a href="https://bosiptv.com/sp/bein3.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/313_144.png" alt="beIN Sports 3">
+<span>beIN Sports 3</span>
+</a>
+<a href="https://bosiptv.com/sp/spotv.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/456_144.png" alt="SPOTV">
+<span>SPOTV</span>
+</a>
+<a href="https://bosiptv.com/sp/spotv2.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/474_144.png" alt="SPOTV2">
+<span>SPOTV2</span>
+</a>
+<a href="https://astro.com.my/channel34" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/339_144.png" alt="Eurosport">
+<span>Eurosport</span>
+</a>
+<a href="https://astro.com.my/channel35" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/503_144.png" alt="W-Sport">
+<span>W-Sport</span>
+</a>
+<a href="https://bosiptv.com/sp/Premiersport.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/393_144.png" alt="Premier Sports Rugby">
+<span>Premier Sports Rugby</span>
+</a>
+<a href="https://astro.com.my/channel36" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/189_144.png" alt="Golf Channel">
+<span>Golf Channel</span>
+</a>
+<a href="https://bosiptv.com/sp/Cricket.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/197_144.png" alt="Astro Cricket">
+<span>Astro Cricket</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-wwe/" target="_blank" class="channel">
+<img src="https://github.com/hpmurah2u/pejal/blob/PEJAL/WWE%20290x157.png?raw=true" alt="WWE Network HD">
+<span>WWE Network HD</span>
+</a>
+<a href="https://azad.onthewifi.com/hits.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/179_144.png" alt="HITS HD">
+<span>HITS HD</span>
+</a>
+<a href="https://azad.onthewifi.com/hitsnow.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/524_144.png" alt="HITS NOW">
+<span>HITS NOW</span>
+</a>
+<a href="https://azad.onthewifi.com/hitsmov.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/391_144.png" alt="HITS Movies">
+<span>HITS Movies</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-boo/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/251_144.png" alt="Astro Boo">
+<span>Astro Boo</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-hbo/" target="_blank" class="channel">
+<img src="https://www.astro-com.my/wp-content/uploads/2016/01/Astro-HBO-HD-Ch431-300x185.png" alt="HBO">
+<span>HBO</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-cinemax/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/337_144.png" alt="Cinemax">
+<span>Cinemax</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-showcase/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/454_144.png" alt="Astro Showcase">
+<span>Astro Showcase</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-hbofamily/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/450_144.png" alt="HBO Family">
+<span>HBO Family</span>
+</a>
+<a href="https://azad.onthewifi.com/hbohits.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/449_144.png" alt="HBO Hits">
+<span>HBO Hits</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-tvnmovies/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/274_144.png" alt="tvN Movies">
+<span>tvN Movies</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-awani/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/436_144.png" alt="Astro Awani">
+<span>Astro Awani</span>
+</a>
+<a href="https://rtm-player.glueapi.io/latest/h/5" target="_blank" class="channel">
+<img src="https://static.wikia.nocookie.net/logopedia/images/7/72/Berita_RTM_v2.png" alt="Berita RTM">
+<span>Berita RTM</span>
+</a>
+<a href="https://azad.onthewifi.com/bernama.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/160_144.png" alt="Bernama TV">
+<span>Bernama TV</span>
+</a>
+<a href="https://astro.com.my/channel48" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/426_144.png" alt="CGTN">
+<span>CGTN</span>
+</a>
+<a href="https://sepahtu.3utilities.com/cnn.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/336_144.png" alt="CNN HD">
+<span>CNN HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/bbcnews.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/366_144.png" alt="BBC News HD">
+<span>BBC News HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/aljazeera.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/374_144.png" alt="Al Jazeera English HD">
+<span>Al Jazeera English HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/skynews.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/155_144.png" alt="Sky News HD">
+<span>Sky News HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/cna.html?t=1745595182" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/295_144.png" alt="CNA HD">
+<span>CNA HD</span>
+</a>
+<a href="https://astro.com.my/channel50" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/423_144.png" alt="CNBC Asia HD">
+<span>CNBC Asia HD</span>
+</a>
+<a href="https://astro.com.my/channel50" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/422_144.png" alt="Bloomberg TV HD">
+<span>Bloomberg TV HD</span>
+</a>
+<a href="https://astro.com.my/channel50" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/461_144.png" alt="ABC Australia HD">
+<span>ABC Australia HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/lovnat.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/483_144.png" alt="Love Nature">
+<span>Love Nature</span>
+</a>
+<a href="https://sepahtu.3utilities.com/globaltrekker.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/482_144.png" alt="Global Trekker">
+<span>Global Trekker</span>
+</a>
+<a href="https://sepahtu.3utilities.com/discov.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/376_144.png" alt="Discovery Channel HD">
+<span>Discovery Channel HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/discoasia.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/136_144.png" alt="Discovery Asia HD">
+<span>Discovery Asia HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/bbcearth.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/452_144.png" alt="BBC Earth">
+<span>BBC Earth</span>
+</a>
+<a href="https://azad.onthewifi.com/history.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/144_144.png" alt="History HD">
+<span>History HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/animpla.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/377_144.png" alt="Animal Planet HD">
+<span>Animal Planet HD</span>
+</a>
+<a href="https://sepahtu.3utilities.com/tutortvsmk.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/411_144.png" alt="Astro Tutor TV">
+<span>Astro Tutor TV</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-ceria/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/386_144.png" alt="Astro Ceria">
+<span>Astro Ceria</span>
+</a>
+<a href="https://sepahtu.3utilities.com/dreamworks.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/485_144.png" alt="DreamWorks">
+<span>DreamWorks</span>
+</a>
+<a href="https://sepahtu.3utilities.com/carnet.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/371_144.png" alt="Cartoon Network HD">
+<span>Cartoon Network HD</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-nick/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/370_144.png" alt="Nickelodeon HD">
+<span>Nickelodeon HD</span>
+</a>
+<a href="https://hpmurah2u.github.io/hpmurah2u.github.io-nickjr/" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/392_144.png" alt="Nick Jr.">
+<span>Nick Jr.</span>
+</a>
+<a href="https://sepahtu.3utilities.com/moonbug.html" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/465_144.png" alt="Moonbug">
+<span>Moonbug</span>
+</a>
+<a href="https://astro.com.my/channel39" target="_blank" class="channel">
+<img src="https://divign0fdw3sv.cloudfront.net/Images/ChannelL
